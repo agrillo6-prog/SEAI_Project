@@ -1,0 +1,12 @@
+{
+  "variant": "shaped",
+  "algo": "dqn",
+  "seed": 0,
+  "shaping": "headway",
+  "steps": 100000,
+  "train_seconds": 5660.299847667,
+  "steps_per_s": 17.666908589872126,
+  "train_episodes": 5981,
+  "params_learned": 73733,
+  "params_inference": 73733
+}

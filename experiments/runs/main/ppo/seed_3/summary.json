@@ -1,0 +1,12 @@
+{
+  "variant": "main",
+  "algo": "ppo",
+  "seed": 3,
+  "shaping": "none",
+  "steps": 100000,
+  "train_seconds": 4824.086818294996,
+  "steps_per_s": 20.729311840068327,
+  "train_episodes": 4305,
+  "params_learned": 146438,
+  "params_inference": 73733
+}
