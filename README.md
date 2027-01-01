@@ -73,7 +73,7 @@ To verify the entire pipeline in a few minutes without overwriting full experime
 
 ---
 
-## References and Software
+## References
 
 1. HighwayEnv: E. Leurent, *An Environment for Autonomous Driving Decision-Making*, 2018. <https://github.com/Farama-Foundation/HighwayEnv>
 2. Gymnasium: M. Towers et al., arXiv:2407.17032, 2024. <https://github.com/Farama-Foundation/Gymnasium>
