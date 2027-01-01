@@ -75,11 +75,12 @@ To verify the entire pipeline in a few minutes without overwriting full experime
 
 ## References and Software
 
-1. **HighwayEnv:** E. Leurent, *An Environment for Autonomous Driving Decision-Making*, 2018. <https://github.com/Farama-Foundation/HighwayEnv>
-2. **Gymnasium:** M. Towers et al., arXiv:2407.17032, 2024. <https://github.com/Farama-Foundation/Gymnasium>
-3. **Stable-Baselines3:** A. Raffin et al., JMLR 22(268), 2021. <https://github.com/DLR-RM/stable-baselines3>
-4. **DQN:** V. Mnih et al., *Human-level control through deep reinforcement learning*, Nature 518, 2015.
-5. **PPO and GAE:** J. Schulman et al., *Proximal Policy Optimization Algorithms*, arXiv:1707.06347, 2017; J. Schulman et al., *High-Dimensional Continuous Control Using Generalized Advantage Estimation*, ICLR 2016.
-6. **Methodology and statistics:** P. Henderson et al., *Deep Reinforcement Learning that Matters*, AAAI 2018; R. Agarwal et al., *Deep RL at the Edge of the Statistical Precipice*, NeurIPS 2021; J. Cohen, *Statistical Power Analysis for the Behavioral Sciences* (2nd ed.), 1988.
-7. **DQN baseline script:** Farama Foundation, HighwayEnv, `scripts/sb3_highway_dqn.py` (starting point for DQN network, learning rate, buffer, batch size, gamma, and update schedule). <https://github.com/Farama-Foundation/HighwayEnv/blob/master/scripts/sb3_highway_dqn.py>
-8. **Core scientific Python stack:** PyTorch, NumPy, pandas, SciPy, Matplotlib.
+1. HighwayEnv: E. Leurent, *An Environment for Autonomous Driving Decision-Making*, 2018. <https://github.com/Farama-Foundation/HighwayEnv>
+2. Gymnasium: M. Towers et al., arXiv:2407.17032, 2024. <https://github.com/Farama-Foundation/Gymnasium>
+3. Stable-Baselines3: A. Raffin et al., JMLR 22(268), 2021. <https://github.com/DLR-RM/stable-baselines3>
+4. DQN: V. Mnih et al., *Human-level control through deep reinforcement learning*, Nature 518, 2015.
+5. PPO and GAE: J. Schulman et al., *Proximal Policy Optimization Algorithms*, arXiv:1707.06347, 2017; J. Schulman et al., *High-Dimensional Continuous Control Using Generalized Advantage Estimation*, ICLR 2016.
+6. P. Henderson et al., *Deep Reinforcement Learning That Matters*, Proc. 32nd AAAI Conference on Artificial Intelligence (AAAI-18), 2018.
+7. R. Agarwal et al., *Deep Reinforcement Learning at the Edge of the Statistical Precipice*, Advances in Neural Information Processing Systems 34 (NeurIPS), 2021.
+8. J. Cohen, *Statistical Power Analysis for the Behavioral Sciences* (2nd ed.), Lawrence Erlbaum Associates, 1988.
+9. Farama Foundation, HighwayEnv, `scripts/sb3_highway_dqn.py` (starting point for DQN network, learning rate, buffer, batch size, gamma, and update schedule). <https://github.com/Farama-Foundation/HighwayEnv/blob/master/scripts/sb3_highway_dqn.py>
